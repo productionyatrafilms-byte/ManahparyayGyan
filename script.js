@@ -184,8 +184,8 @@ function updateText(language) {
   const h1 = document.querySelector("nav h1");
   const fallbacks = {
     English: "Manahparyay Gyan",
-    Hindi: "मानसिक ज्ञान",
-    Gujrati: "માનસિક જ્ઞાન",
+    Hindi: "મનહપર્યય જ્ઞાન",
+    Gujrati: "मनःपर्याय ज्ञान",
   };
 
   fetch("new1/json/data.json")
